@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Vicente 👋
 
-<!--
-**vicenteprzz/vicenteprzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Artificial Intelligence Engineering student at the University of Alicante.
 
-Here are some ideas to get you started:
+I'm passionate about Artificial Intelligence, Machine Learning and Large Language Models (LLMs). I enjoy solving technical problems, developing software and continuously learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Technologies
+
+- Python
+- C++
+- C
+- JavaScript
+- TensorFlow
+- SQL
+- Git
+- GitHub
+
+## 📚 Currently Learning
+
+- Machine Learning
+- Deep Learning
+- Generative AI
+- Large Language Models (LLMs)
+
+## 🎯 Looking for
+
+I'm currently looking for remote opportunities as:
+
+- AI Trainer
+- LLM Evaluator
+- AI Data Annotator
+
+Feel free to connect with me on LinkedIn!
