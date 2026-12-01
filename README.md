@@ -1,33 +1,26 @@
 # Hi, I'm Vicente 👋
 
-🎓 Artificial Intelligence Engineering student at the University of Alicante.
+BSc student in **Artificial Intelligence Engineering** at the University of Alicante. I build things end to end, from ML models and inference pipelines to software that real customers pay for.
 
-I'm passionate about Artificial Intelligence, Machine Learning and Large Language Models (LLMs). I enjoy solving technical problems, developing software and continuously learning new technologies.
+## 🚀 Products I've shipped
 
-## 💻 Technologies
+| | |
+|---|---|
+| 🎬 **[Slugline](https://getslugline.com)** | Desktop app (Mac/Windows) that reads a screenplay and produces the breakdown, shooting schedule, call sheets and budget. It runs fully on-device, in Spanish and Catalan. Commercial product, private source · [website repo](https://github.com/vicenteprzz/slugline) |
+| ⚖️ **[Mi Tribunal](https://vicenteprzz.github.io/mitribunal-web/)** | Reviews the *programación didáctica* of Spanish teacher-exam candidates against the criteria of their specific examining board. Pre-sale landing · [repo](https://github.com/vicenteprzz/mitribunal-web) |
 
-- Python
-- C++
-- C
-- JavaScript
-- TensorFlow
-- SQL
-- Git
-- GitHub
+## 🧠 Featured projects
 
-## 📚 Currently Learning
+- **[async-ml-inference-pipeline](https://github.com/vicenteprzz/async-ml-inference-pipeline)**: spam detection (BERT) and OCR (ONNX) served as async microservices with FastAPI, Celery, Redis, MariaDB and Docker Compose, with full pytest suites.
+- **[graph-matching-willow](https://github.com/vicenteprzz/graph-matching-willow)**: keypoint graph matching on WILLOW-ObjectClass. Delaunay graphs, node2vec features, and Sinkhorn and SoftAssign implemented from scratch, reaching up to 92% matching accuracy.
+- **[practica-sistemas-microservicios](https://github.com/vicenteprzz/practica-sistemas-microservicios)**: a Dockerised data-acquisition → ML-prediction → orchestration microservice architecture.
 
-- Machine Learning
-- Deep Learning
-- Generative AI
-- Large Language Models (LLMs)
+## 💻 Tech
 
-## 🎯 Looking for
+**Languages:** Python · C++ · C · JavaScript · SQL  
+**ML / AI:** TensorFlow · Hugging Face Transformers · ONNX Runtime · NumPy/SciPy · LLMs  
+**Backend & infra:** FastAPI · Celery · Redis · Docker · MariaDB · Git
 
-I'm currently looking for remote opportunities as:
+## 🎯 Open to
 
-- AI Trainer
-- LLM Evaluator
-- AI Data Annotator
-
-Feel free to connect with me on LinkedIn!
+Remote roles in **AI/LLM evaluation, AI training and ML engineering**, as well as internships. Feel free to reach out on LinkedIn!
